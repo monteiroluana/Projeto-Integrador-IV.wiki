@@ -1,1 +1,1 @@
-Welcome to the Projeto-Integrador-IV wiki!
+Aqui juntaremos informações que irão auxiliar a comunicação entre frontend e backend da nossa aplicação.
