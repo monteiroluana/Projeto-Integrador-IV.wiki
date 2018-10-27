@@ -9,7 +9,7 @@ filtre no banco por categorias. Exemplo de url ---> produtos/categoria/esporte
 
 ![Pesquisar imagem](https://image.ibb.co/h936RV/pesquisa.png)
 
-* Pra pesquisar imagem é feito um get com o conteúdo do campo digitado pelo usuário. Exemplo produto/<valor que o usuário digitar>
+* Pra pesquisar produtos é feito um get com o conteúdo do campo digitado pelo usuário. Exemplo produto/<valor que o usuário digitar>
 
 # Cadastro e Login com Facebook
 
@@ -17,6 +17,8 @@ filtre no banco por categorias. Exemplo de url ---> produtos/categoria/esporte
 
 * Após o usuário inserir e-mail e senha e entrar no Facebook, teremos um id que o Face retorna e é único daquele usuário. Esse id deve ser salvo do nosso lado também para conseguirmos controlar acesso através do Facebook. O usuário é redirecionado para o formulário de cadastro já pré-preenchido com as informações do Facebook. Usuário confirma esses dados e faremos um post com os dados preenchidos e o id do Facebook daquele usuário. 
 Ex: cliente/cadastro
+
+OBS: pode ser interessante adicionar na tabela de usuário um campo chamado "formaDeLogin" que é um VARCHAR e teria seu valor como 'facebook' ou 'google'. Dessa maneira podemos seguir essa mesma abordagem para possibilitar logins com contas google também. Teríamos então apenas dois campo a mais: IdLogin e formaDeLogin.
 
 
 ## Login
